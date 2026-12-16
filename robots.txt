@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://buydocumentskyc.shop/sitemap.xml
