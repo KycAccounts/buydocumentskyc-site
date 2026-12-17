@@ -55,3 +55,23 @@ Create GitHub repo, push (binaries favicon.ico/apple-touch-icon.png/favicon-512.
 need web upload — push-files is UTF-8 only), Cloudflare zone + NS switch at Spaceship
 Usakyc1 (remove DS first), Worker/Pages custom domains apex+www, live content-depth
 check, GSC property + sitemap submit, IndexNow submit after key file is live.
+
+## Top-50 exchange link-verification products (2026-12-17, owner order)
+"add these products to remaining sites also" — added all 50 exchanges from
+~/workspace/cloudflare-new/TOP50_EXCHANGES.txt as "<Exchange> KYC Link
+Verification" products (slug <exchange>-kyc-link-verification), documents-ready
+angle: client sends their KYC link, we check documents first and verify via
+the link, account stays in client's login. Existing 8 document products,
+theme, logo, contacts unchanged.
+- Total products: 58 (8 + 50). Prices tiered: #1-10 $209-$299, #11-30
+  $160-$199, #31-50 $111-$148, all unique, no adjacent identical.
+- New category: /categories/exchange-link-verification/ listing all 50;
+  products index lists 58; home adds top-10 exchange section + category card.
+- Pages: 73 checked (72 sitemap <loc>, lastmod 2026-12-17, + 404.html).
+- Product depth ~780-810 visible words; JSON-LD price = visible; FAQPage
+  matches visible FAQs; no guarantee/refund/review claims.
+- verify config: expected_products 58, expected_categories 5; exchange names
+  removed from brand scan (config.yaml + self_improve.py defaults, this site
+  only, owner order) — non-exchange brands still fail.
+- Unique SVG product image per exchange in site palette.
+- verify.py: Checked 73 pages, 0 issues, exit 0.
